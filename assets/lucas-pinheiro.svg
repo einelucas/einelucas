@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="288" viewBox="0 0 1200 288" role="img" aria-labelledby="name description">
+  <title id="name">Lucas Pinheiro · Desenvolvedor full-stack</title>
+  <desc id="description">Três camadas em perspectiva isométrica formam um circuito com o monograma LP.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2=".18">
+      <stop stop-color="#0a1024"/>
+      <stop offset=".5" stop-color="#101941"/>
+      <stop offset="1" stop-color="#1e3183"/>
+    </linearGradient>
+    <radialGradient id="light">
+      <stop stop-color="#466eff" stop-opacity=".9"/>
+      <stop offset="1" stop-color="#2444db" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="top" x2=".86" y2="1">
+      <stop stop-color="#a1e2ff"/>
+      <stop offset=".33" stop-color="#627eff"/>
+      <stop offset=".7" stop-color="#3649ed"/>
+      <stop offset="1" stop-color="#4122aa"/>
+    </linearGradient>
+    <linearGradient id="edge">
+      <stop stop-color="#879bff"/>
+      <stop offset=".1" stop-color="#263bde"/>
+      <stop offset=".47" stop-color="#5169fd"/>
+      <stop offset=".5" stop-color="#9dc6ff"/>
+      <stop offset=".54" stop-color="#4057f1"/>
+      <stop offset=".96" stop-color="#1c1f8f"/>
+      <stop offset="1" stop-color="#627aff"/>
+    </linearGradient>
+    <linearGradient id="middle" x2="0" y2="1">
+      <stop stop-color="#142773"/>
+      <stop offset=".62" stop-color="#1532ad"/>
+      <stop offset="1" stop-color="#5279ff"/>
+    </linearGradient>
+    <pattern id="grid" width="96" height="48" patternUnits="userSpaceOnUse">
+      <path d="M0 0 96 48M96 0 0 48" stroke="#a0bbff" stroke-opacity=".23" stroke-width="1" fill="none"/>
+    </pattern>
+    <linearGradient id="fade">
+      <stop stop-color="white" stop-opacity="0"/>
+      <stop offset=".33" stop-color="white"/>
+    </linearGradient>
+    <mask id="gridMask"><path fill="url(#fade)" d="M564 0h636v288H564z"/></mask>
+    <clipPath id="frame"><rect width="1200" height="288" rx="20"/></clipPath>
+    <path id="plate" d="M-142-9-20-70Q0-80 20-70L142-9Q160 0 142 9L20 70Q0 80-20 70L-142 9Q-160 0-142-9Z"/>
+    <path id="side" d="M-151 0v11q0 4.5 9 9l122 61q20 10 40 0l122-61q9-4.5 9-9V0L0 63Z" fill="url(#edge)"/>
+    <g id="node">
+      <circle r="6" fill="#152460" stroke="#8dabff" stroke-width="2"/>
+      <circle r="2" fill="#d5f5ff"/>
+    </g>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="288" fill="url(#bg)"/>
+    <ellipse cx="960" cy="158" rx="350" ry="245" fill="url(#light)"/>
+    <path fill="url(#grid)" mask="url(#gridMask)" d="M564 0h636v288H564z"/>
+    <g fill="none" stroke="#81adff" stroke-width="2" stroke-linejoin="round">
+      <path d="M744 84l126 63h96M1128 36l-144 72M1160 248l-152-76M1152 144l-120 60"/>
+      <path d="M672 312l192-96M720 0l144 72M1200 216l-96-48V96l120-60M864 264l-168-84" opacity=".54"/>
+    </g>
+    <use xlink:href="#node" x="744" y="84"/>
+    <use xlink:href="#node" x="1128" y="36"/>
+    <use xlink:href="#node" x="1160" y="248"/>
+    <use xlink:href="#node" x="1152" y="144"/>
+    <use xlink:href="#node" x="696" y="180"/>
+    <g transform="translate(950 188) scale(.88)">
+      <use xlink:href="#side"/>
+      <use xlink:href="#plate" fill="#0d1957" stroke="#7f9bff" stroke-width="2"/>
+      <use xlink:href="#plate" fill="url(#grid)"/>
+      <use xlink:href="#plate" transform="scale(.83)" fill="none" stroke="#5c75f9" stroke-width="1.5"/>
+    </g>
+    <g transform="translate(950 139) scale(.88)">
+      <use xlink:href="#side"/>
+      <use xlink:href="#plate" fill="url(#middle)" stroke="#90bdff" stroke-width="2"/>
+      <use xlink:href="#plate" transform="scale(.82)" fill="#213ace" stroke="#85adff" stroke-width="2"/>
+    </g>
+    <g transform="translate(950 90) scale(.88)">
+      <use xlink:href="#side"/>
+      <use xlink:href="#plate" fill="url(#top)" stroke="#bcddff" stroke-width="2"/>
+      <g transform="matrix(1 .5 -1 .5 0 0)" fill="#fff">
+        <path d="M-50-32h17v47h25v16h-42Z"/>
+        <path fill-rule="evenodd" d="M-2-32h29C60-32 60 14 27 14H15v17H-2Zm17 15V-1h11C38-1 38-17 26-17Z"/>
+      </g>
+    </g>
+    <g font-family="Arial, Helvetica, sans-serif">
+      <text x="58" y="146" fill="#fff" font-size="95" font-weight="700" letter-spacing="-5" textLength="641" lengthAdjust="spacingAndGlyphs">Lucas Pinheiro<tspan fill="#7093ff">.</tspan></text>
+      <text x="64" y="205" fill="#c6d4ff" font-size="38" letter-spacing="-.8" textLength="396" lengthAdjust="spacingAndGlyphs">Desenvolvedor full-stack</text>
+    </g>
+  </g>
+</svg>

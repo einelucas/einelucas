@@ -1,58 +1,44 @@
-![Banner de Lucas Pinheiro](https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,35:312E81,70:6D28D9,100:4C1D95&height=190&section=header&text=Lucas%20Pinheiro&fontSize=40&fontColor=FFFFFF&fontAlignY=38&desc=Desenvolvedor%20Full-Stack%20%7C%20Software%20%2B%20Produto%20%2B%20Ind%C3%BAstria&descAlignY=60&descSize=16)
+![Lucas Pinheiro — Desenvolvedor full-stack](./assets/lucas-pinheiro.svg)
 
-<div align="center">
+<p align="center">
+  <a href="https://lucasportfolio-gamma.vercel.app/">Portfólio</a> ·
+  <a href="https://www.linkedin.com/in/lucas-f-n-pinheiro">LinkedIn</a> ·
+  <a href="mailto:lucaspinheiro863@gmail.com">E-mail</a>
+</p>
 
-[Portfólio](https://lucasportfolio-gamma.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/lucas-f-n-pinheiro) · [E-mail](mailto:lucaspinheiro863@gmail.com)
+Sou desenvolvedor full-stack e fundador da **[Nexotiva](https://nexotiva.com.br/)**. Trabalho com planejamento industrial em Dourados (MS) e curso Engenharia de Software.
 
-</div>
+Desenvolvo o **[Nexotiva Hub](https://nexotiva.com.br/projetos/nexotiva-hub)** com Nuxt, FastAPI e PostgreSQL. Cada empresa escolhe os módulos que usa e define quem pode acessá-los. No **NexoDocs**, por exemplo, a equipe acompanha as revisões de um documento até a aprovação.
 
-## Sobre mim
+## NexoTarget · Código aberto
 
-Sou graduando em **Engenharia de Software** e desenvolvedor full-stack, com foco na criação de aplicações que resolvem problemas reais.
+**Dois bancos se chamam `app`. Qual deles vai receber a migração?**
 
-Trabalho principalmente com **TypeScript, React, Next.js, Node.js e PostgreSQL**, incluindo autenticação, APIs, modelagem de dados e integrações com inteligência artificial. Minha experiência em planejamento industrial, operações e qualidade também me ajuda a transformar processos complexos em soluções digitais mais simples e úteis.
+Sou o mantenedor principal do **[NexoTarget](https://github.com/nexotiva/nexotarget)**. A CLI e o SDK em TypeScript verificam se o banco conectado corresponde ao destino registrado para a operação.
 
-Atualmente, busco oportunidades remotas em desenvolvimento de software nas quais eu possa contribuir com visão de produto, aprendizado contínuo e entrega de ponta a ponta.
+Na [demonstração offline](https://github.com/nexotiva/nexotarget/blob/main/examples/wrong-database.mjs), a migração é para homologação. A verificação retorna `ALLOW` para o banco esperado e `DENY` se a conexão apontar para produção. Nenhuma migração é executada.
 
-## Projetos em destaque
+[Como testar a versão alfa](https://github.com/nexotiva/nexotarget#quickstart) · [Como surgiu o projeto](https://github.com/nexotiva/nexotarget/blob/main/docs/STORY.md)
 
-| Projeto | O que demonstra | Tecnologias principais |
-| --- | --- | --- |
-| [ChainLinks](https://github.com/einelucas/chainlinks) | SaaS multiusuário para criação e personalização de páginas de links, com pré-visualização e gerenciamento de conteúdo. | Next.js, TypeScript, Prisma, PostgreSQL |
-| [Central de Solicitações](https://github.com/einelucas/sistema-de-chamados) | Sistema de chamados com perfis de acesso, histórico, indicadores e organização do fluxo de atendimento. | Nuxt, Vue, FastAPI, PostgreSQL |
-| [SmartPlate AI](https://github.com/einelucas/smartplate-ai) | Plataforma para geração de planos alimentares com IA, autenticação, persistência de dados e assinaturas. | Next.js, TypeScript, Prisma, PostgreSQL, OpenAI API |
-| [Mini ERP](https://github.com/einelucas/mini-erp) | API para gestão de entidades e rotinas de negócio, com autenticação e banco de dados relacional. | Node.js, Express, Prisma, PostgreSQL |
+## Projetos por dentro
 
-## Tecnologias
+**[Central de Solicitações](https://github.com/einelucas/sistema-de-chamados)** · Python, FastAPI e Nuxt<br>
+Em um dos [testes de SLA](https://github.com/einelucas/sistema-de-chamados/blob/main/backend/tests/test_nexotiva_sla_regression.py), um chamado chega no fim da sexta-feira com prazo de duas horas úteis. Como a segunda-feira é feriado, o prazo vence na terça.
 
-<div align="center">
+**[GPT Wrapped](https://github.com/einelucas/gpt-wrapped)** · Vue, Canvas e WebCodecs<br>
+Transforma o histórico do ChatGPT em uma retrospectiva em vídeo. Um [Web Worker](https://github.com/einelucas/gpt-wrapped/blob/main/src/import.worker.js) lê o arquivo em partes, sem enviar as conversas a um servidor. [Experimente com dados fictícios](https://gpt-wrapped-kohl.vercel.app/).
 
-**Frontend**
+**[Refúgio das Flores](https://github.com/einelucas/refugiodasflorescatalogo)** · Next.js, Prisma e PostgreSQL<br>
+O cliente informa o CEP e recebe uma [cotação de frete](https://github.com/einelucas/refugiodasflorescatalogo/blob/main/app/api/calcular-frete/route.ts) com base no peso e nas dimensões que o ateliê cadastrou. O pedido segue para o WhatsApp.
 
-<img src="https://skillicons.dev/icons?i=ts,react,nextjs,vue,nuxt,tailwind&theme=dark" alt="TypeScript, React, Next.js, Vue, Nuxt e Tailwind CSS" />
+**[SmartPlate AI](https://github.com/einelucas/smartplate-ai)** · Next.js, OpenRouter e Stripe<br>
+Gera cardápios semanais e listas de compras a partir das preferências de cada pessoa. Os [webhooks da Stripe](https://github.com/einelucas/smartplate-ai/blob/main/app/api/stripe-webhook/route.ts) atualizam o acesso conforme o status da assinatura.
 
-**Backend e dados**
+**[Café do Poeta](https://nexotiva.com.br/projetos/cafe-do-poeta)** · Nuxt, Vue e PostgreSQL<br>
+O pedido feito no tablet da mesa aparece em tempo real na cozinha. A equipe registra as etapas do preparo e o caixa acompanha o total da comanda.
 
-<img src="https://skillicons.dev/icons?i=nodejs,express,python,fastapi,postgres,prisma&theme=dark" alt="Node.js, Express, Python, FastAPI, PostgreSQL e Prisma" />
+## Tecnologias que uso
 
-**Ferramentas e deploy**
+<img src="https://skillicons.dev/icons?i=ts,vue,nuxt,react,nextjs,nodejs,python,fastapi,postgres,prisma,docker,githubactions,figma&amp;theme=dark" width="580" alt="TypeScript, Vue, Nuxt, React, Next.js, Node.js, Python, FastAPI, PostgreSQL, Prisma, Docker, GitHub Actions e Figma" />
 
-<img src="https://skillicons.dev/icons?i=git,github,vercel,vscode&theme=dark" alt="Git, GitHub, Vercel e Visual Studio Code" />
-
-</div>
-
-Também trabalho com **APIs REST, Auth.js, Clerk e OpenAI API**.
-
-## Em evolução
-
-- Consolidando fundamentos e boas práticas no [Web Full-Stack Lab](https://github.com/einelucas/web-fullstack-lab)
-- Aprofundando arquitetura, testes automatizados, segurança e qualidade de código
-- Desenvolvendo soluções digitais com aplicação prática em produtos e processos
-
-## Contato
-
-Estou aberto a oportunidades, colaborações e conversas sobre desenvolvimento de software.
-
-- [LinkedIn](https://www.linkedin.com/in/lucas-f-n-pinheiro)
-- [Portfólio](https://lucasportfolio-gamma.vercel.app/)
-- [lucaspinheiro863@gmail.com](mailto:lucaspinheiro863@gmail.com)
+Estou aberto a oportunidades remotas e a colaborações em projetos de código aberto. [Vamos conversar?](mailto:lucaspinheiro863@gmail.com)
